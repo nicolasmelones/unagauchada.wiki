@@ -10,4 +10,4 @@ Grupo: 19
 
 # Entrega 2
 
-[DER](https://mega.nz/#!klgxHaIQ!aqL72W65l9-y7G9_62PGYpVPc0pjUsXvUS_qmgA1LJY)
+[DER](https://drive.google.com/open?id=0Bz5mktZewsioV0FTbklvUUVJN3c)
