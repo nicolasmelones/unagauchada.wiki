@@ -20,8 +20,8 @@ Grupo: 19
 
 # Documentación
 
-19/05/2017 
+## 19/05/2017 
 Se comenzó a utilizar el framework CodeIgniter. Se presentaron problemas de comprensión debido al desconocimiento de la arquitectura MVC y la utilización del framework. Se buscó información sobre la arquitectura MVC y se miraron tutoriales y se buscó información sobro como funciona este framework.
 
-20/05/2017
+## 20/05/2017
 Se realizó un formulario de prueba de lo que sería el formulario para registrarse como usuario. Se comprendieron algunos aspectos del funcionamiento de la arquitectura MVC y como sus componentes (modelo, vista, controlador) interactúan entre si. 
