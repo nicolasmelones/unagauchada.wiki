@@ -20,6 +20,8 @@ Grupo: 19
 
 # Documentación
 
+Scrum Master: Nicolás Melones
+
 ## 19/05/2017 
 Se comenzó a utilizar el framework CodeIgniter. Se presentaron problemas de comprensión debido al desconocimiento de la arquitectura MVC y la utilización del framework. Se buscó información sobre la arquitectura MVC y se miraron tutoriales y se buscó información sobro como funciona este framework.
 
