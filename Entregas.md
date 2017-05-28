@@ -33,3 +33,11 @@ Se probaron validaciones de campo obligatorio en algunos campos del formulario d
 
 ## 22/05/2017
 Se realizaron las validaciones de campo obligatorio en el formulario de registro de usuario. Se presentó un problema al momento de validar un select que aun no se resolvió. Se realizó el formulario de inicio de sesión con las validaciones de campo obligatorio. Aún faltan las validaciones de expresiones regulares.
+
+## 27/05/17
+Se realizaron las validaciones faltantes para los formularios de registro y de iniciar sesión. También para el formulario de registro se valida que no exista el mail en la base de datos.
+Se realizó la historia "Cerrar sesión".
+Se realizó el listado de gauchadas en la página de inicio. Se presentaron problemas al momento de traer los datos desde la base de datos.El problema residía en el pasaje de información entre los componentes modelo, vista, controlador. Estos fueron resueltos, faltando resolver solamente el proceso de mostrar las imágenes.
+También se realizo la pagina para mostrar una gauchada seleccionada. En este caso también se presentaron problemas al momento de traer los datos de la base de datos. Estos fueron resueltos.
+Aún surgen algunos problemas debido al poco tiempo de utilización de esta arquitectura.
+Aún falta comenzar el desarrollo de las historias de usuario "Comprar créditos", "Pedir favor" y el desarrollo del estilo de la página.
