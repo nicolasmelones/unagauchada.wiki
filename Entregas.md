@@ -40,6 +40,5 @@ Se realizó la historia "Cerrar sesión".
 Se realizó el listado de gauchadas en la página de inicio. Se presentaron problemas al momento de traer los datos desde la base de datos.El problema residía en el pasaje de información entre los componentes modelo, vista, controlador. Estos fueron resueltos, faltando resolver solamente el proceso de mostrar las imágenes.
 También se realizo la pagina para mostrar una gauchada seleccionada. En este caso también se presentaron problemas al momento de traer los datos de la base de datos. Estos fueron resueltos.
 Aún surgen algunos problemas debido al poco tiempo de utilización de esta arquitectura.
-Aún falta comenzar el desarrollo de las historias de usuario "Comprar créditos", "Pedir favor".
-
+Aún falta comenzar el desarrollo de las historias de usuario "Comprar créditos", "Pedir favor". 
 Se comenzó a desarrollar el estilo de la página.
