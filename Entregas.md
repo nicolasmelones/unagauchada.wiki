@@ -42,3 +42,7 @@ También se realizo la pagina para mostrar una gauchada seleccionada. En este ca
 Aún surgen algunos problemas debido al poco tiempo de utilización de esta arquitectura.
 Aún falta comenzar el desarrollo de las historias de usuario "Comprar créditos", "Pedir favor".
 Se comenzó a desarrollar el estilo de la página.
+
+## 29/05/17
+Se realizo la historia de usuario "Comprar Crédito". Se creó el formulario y se hicieron las validaciones necesarias. Se presentaron algunos problemas con la sintaxis que utiliza el framework para las consultas a la base de datos. Estos problemas se resolvieron. También se estableció como tarjeta valida un número mayor a 5555555555555555 y tarjeta invalida un número menor a este, para en la demo poder mostrar los distintos casos.
+Se modificó la forma de mostrar los mensajes de error y mensajes de acciones correctas. También se desarrolló un estilo para estos mensajes
