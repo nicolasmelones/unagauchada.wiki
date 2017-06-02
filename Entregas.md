@@ -47,3 +47,9 @@ Se comenzó a desarrollar el estilo de la página.
 Se realizo la historia de usuario "Comprar Crédito". Se creó el formulario y se hicieron las validaciones necesarias. Se presentaron algunos problemas con la sintaxis que utiliza el framework para las consultas a la base de datos. Estos problemas se resolvieron. También se estableció como tarjeta valida un número mayor a 5555555555555555 y tarjeta invalida un número menor a este, para en la demo poder mostrar los distintos casos.
 Se modificó la forma de mostrar los mensajes de error y mensajes de acciones correctas. También se desarrolló un estilo para estos mensajes.
 Se realizó el auto completado de los campos de los formularios en el caso de que algún campo del formulario sea completado erróneamente o no sea completado.
+
+## 31/05/2017
+Se realizó el formulario para la historia de usuario "Alta de gauchada". Se presentaron problemas al momento de mostrar las imágenes que están guardadas en la base de datos.
+
+## 01/06/2017
+Se realizaron las validaciones con javascript. Se realizo la función para cargar la imagen en el formulario para subir un pedido de gauchada. Se realizaron también los mensajes de error. Se solucionó el problema para mostrar imágenes de la base de datos y surgió un problema al cargar las imágenes en la base de datos que fue solucionado.
