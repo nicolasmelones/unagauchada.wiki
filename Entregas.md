@@ -53,3 +53,7 @@ Se realizó el formulario para la historia de usuario "Alta de gauchada". Se pre
 
 ## 01/06/2017
 Se realizaron las validaciones con javascript. Se realizo la función para cargar la imagen en el formulario para subir un pedido de gauchada. Se realizaron también los mensajes de error. Se solucionó el problema para mostrar imágenes de la base de datos y surgió un problema al cargar las imágenes en la base de datos que fue solucionado.
+
+## 02/06/2017
+Se configuró el orden de las gauchadas para que en la pagina de inicio aparezca la ultima gauchada publicada en el tope de la lista y también se dispuso que las gauchadas con fecha limite anterior al día de la fecha no aparezcan en la lista.
+Ademas se bloqueó el boton de responder en la pagina de ver una gauchada, cuando se accede a una gauchada vencida a través de la url, ya que en la lista no aparecen.
