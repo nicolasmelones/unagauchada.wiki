@@ -57,3 +57,10 @@ Se realizaron las validaciones con javascript. Se realizo la función para carga
 ## 02/06/2017
 Se configuró el orden de las gauchadas para que en la pagina de inicio aparezca la ultima gauchada publicada en el tope de la lista y también se dispuso que las gauchadas con fecha limite anterior al día de la fecha no aparezcan en la lista.
 Ademas se bloqueó el boton de responder en la pagina de ver una gauchada, cuando se accede a una gauchada vencida a través de la url, ya que en la lista no aparecen.
+
+---------------------------------------------------------------------------------------------------------------------------
+
+Scrum Master: Juan Ignacio Fernández.
+
+## 13/06/2017
+Habiendo ya asignado las HU para la segunda demo, iniciamos el desarrollo. En este primer día se completaron tres funcionalidades, "Buscar gauchada por palabra", "Buscar gauchada por ciudad" y "Ver perfil", para las cuales se añadieron funciones a la barra/menú principal del sistema y una secundaria de búsqueda en el index, y una vista nueva para los perfiles con permisos distintos cuando el perfil es el propio o ajeno, aunque aún no completa debido a la dependencia con funcionalidades futuras.
