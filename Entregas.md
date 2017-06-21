@@ -64,3 +64,6 @@ Scrum Master: Juan Ignacio Fernández.
 
 ## 13/06/2017
 Habiendo ya asignado las HU para la segunda demo, iniciamos el desarrollo. En este primer día se completaron tres funcionalidades, "Buscar gauchada por palabra", "Buscar gauchada por ciudad" y "Ver perfil", para las cuales se añadieron funciones a la barra/menú principal del sistema y una secundaria de búsqueda en el index, y una vista nueva para los perfiles con permisos distintos cuando el perfil es el propio o ajeno, aunque aún no completa debido a la dependencia con funcionalidades futuras.
+
+## 20/06/2017
+Iniciamos las historias "Editar perfil", "Editar gauchada" y "Eliminar gauchada", y dimos por terminadas "Buscar gauchada por palabra" y "Buscar gauchada por ciudad". Para esto se agregaron los formularios con los campos modificables correspondientes en el perfil y la gauchada, las verificaciones de seguridad, dependencia y requisitos, y los botones/links, aún sin estilo.
