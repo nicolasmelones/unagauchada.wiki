@@ -67,3 +67,6 @@ Habiendo ya asignado las HU para la segunda demo, iniciamos el desarrollo. En es
 
 ## 20/06/2017
 Iniciamos las historias "Editar perfil", "Editar gauchada" y "Eliminar gauchada", y dimos por terminadas "Buscar gauchada por palabra" y "Buscar gauchada por ciudad". Para esto se agregaron los formularios con los campos modificables correspondientes del perfil y la gauchada, las verificaciones de seguridad, dependencia y requisitos, y los botones/links, aún sin estilo.
+
+## 24/06/2017
+Las historias "Buscar gauchada por categoría" y "Comentar gauchada" fueron iniciadas y terminadas, para esto fue necesario agregar las tablas correspondientes a la base de datos y modificar las anteriores para referenciar. Se agregó el campo "Seleccione una sección" a "Editar gauchada" y "Alta de gauchada", que también se puede ver en "Ver una gauchada". A la barra de búsqueda del index se le agregó el nuevo campo, por lo que ahora consta de tres campos independientes para buscar por palabra, ciudad y sección. Respecto a la funcionalidad "Comentar gauchada", se puede utilizar cuando se ve una y próximamente el dueño de esta podrá responderlos.
