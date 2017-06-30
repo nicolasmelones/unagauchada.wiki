@@ -79,3 +79,4 @@ La historia "Ofrecerse" y "Aceptar ofrecimiento" fueron hechas en esta sesión d
 
 ## 29/06/2017
 Por último quedó la historia "Valorar realización de gauchada", esta se puede utilizar accediendo al perfil donde se encuentra un link a una lista con las valoraciones pendientes y ahí se elige "Bueno", "Neutro" y "Malo". "Bueno" suma un punto y un crédito a quien se ofreció, "Neutro" no genera cambio alguno y "Malo" le resta dos puntos. Además de esto, se modificaron anteriores funcionalidades: "Editar gauchada" no se puede utilizar si la gauchada tiene ofrecimientos, "Eliminar gauchada" no devuelve el crédito si esta tiene ofrecimientos, "Alta de gauchada" no se puede utilizar si tenemos valoraciones pendientes y "Ver perfil" muestra el puntaje del usuario en su perfil.
+ 
