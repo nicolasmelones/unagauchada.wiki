@@ -63,10 +63,19 @@ Ademas se bloqueó el boton de responder en la pagina de ver una gauchada, cuand
 Scrum Master: Juan Ignacio Fernández.
 
 ## 13/06/2017
-Habiendo ya asignado las HU para la segunda demo, iniciamos el desarrollo. En este primer día se completaron tres funcionalidades, "Buscar gauchada por palabra", "Buscar gauchada por ciudad" y "Ver perfil", para las cuales se añadieron funciones a la barra/menú principal del sistema y una secundaria de búsqueda en el index, y una vista nueva para los perfiles con permisos distintos cuando el perfil es el propio o ajeno, aunque aún no completa debido a la dependencia con funcionalidades futuras.
+Habiendo ya asignado las HU para la segunda demo, iniciamos el desarrollo. En este primer día se completaron tres funcionalidades, "Buscar gauchada por palabras", "Buscar gauchada por ciudad" y "Ver perfil", para las cuales se añadieron funciones a la barra/menú principal del sistema y una secundaria de búsqueda en el index, y una vista nueva para los perfiles con permisos distintos cuando el perfil es el propio o ajeno, aunque aún no completa debido a la dependencia con funcionalidades futuras.
 
 ## 20/06/2017
 Iniciamos las historias "Editar perfil", "Editar gauchada" y "Eliminar gauchada", y dimos por terminadas "Buscar gauchada por palabra" y "Buscar gauchada por ciudad". Para esto se agregaron los formularios con los campos modificables correspondientes del perfil y la gauchada, las verificaciones de seguridad, dependencia y requisitos, y los botones/links, aún sin estilo.
 
 ## 24/06/2017
-Las historias "Buscar gauchada por categoría" y "Comentar gauchada" fueron iniciadas y terminadas, para esto fue necesario agregar las tablas correspondientes a la base de datos y modificar las anteriores para referenciar. Se agregó el campo "Seleccione una sección" a "Editar gauchada" y "Alta de gauchada", que también se puede ver en "Ver una gauchada". A la barra de búsqueda del index se le agregó el nuevo campo, por lo que ahora consta de tres campos independientes para buscar por palabra, ciudad y sección. Respecto a la funcionalidad "Comentar gauchada", se puede utilizar cuando se ve una y próximamente el dueño de esta podrá responderlos.
+Las historias "Buscar gauchada por sección" y "Comentar gauchada" fueron iniciadas y terminadas, para esto fue necesario agregar las tablas correspondientes a la base de datos y modificar las anteriores para referenciar. Se agregó el campo "Seleccione una sección" a "Editar gauchada" y "Alta de gauchada", que también se puede ver en "Ver una gauchada". A la barra de búsqueda del index se le agregó el nuevo campo, por lo que ahora consta de tres campos independientes para buscar por palabra, ciudad y sección. Respecto a la funcionalidad "Comentar gauchada", se puede utilizar cuando se ve una y próximamente el dueño de esta podrá responderlos.
+
+## 27/06/2017
+La historia "Responder comentario" fue hecha por completa en esta fecha. En esta se puede comentar una gauchada para que el dueño de esta responda a una duda o cualquier otro comentario. Además se modificó la HU "Eliminar gauchada", que ahora efectúa una baja lógica y no física, se agregó "Eliminar imagen" a la historia "Editar gauchada", lo que deja la imagen por defecto, y en el index no se listan las historias eliminadas.
+
+## 28/06/2017
+La historia "Ofrecerse" y "Aceptar ofrecimiento" fueron hechas en esta sesión de desarrollo con todas sus verificaciones y controles correspondientes. Estos ofrecimientos se vinculan a la gauchada, el dueño de esta podrá verlos, elegir uno para que esta se realice y así valorar su acción para que este gane créditos y puntos.
+
+## 29/06/2017
+Por último quedó la historia "Valorar ofrecimiento", esta se puede utilizar accediendo al perfil donde se encuentra un link a una lista con las valoraciones pendientes y ahí se elige "Bueno", "Neutro" y "Malo". "Bueno" suma un punto y un crédito a quien se ofreció, "Neutro" no genera cambio alguno y "Malo" le resta dos puntos. Además de esto, se modificaron anteriores funcionalidades: "Editar gauchada" no se puede utilizar si la gauchada tiene ofrecimientos, "Eliminar gauchada" no devuelve el crédito si esta tiene ofrecimientos, "Alta de gauchada" no se puede utilizar si tenemos valoraciones pendientes y "Ver perfil" muestra el puntaje del usuario en su perfil.
