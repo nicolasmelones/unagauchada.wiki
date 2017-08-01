@@ -85,5 +85,5 @@ Por último quedó la historia "Valorar realización de gauchada", esta se puede
 Scrum Master: Láttaro Guido.
 
 ## 31/07/2017
-Una vez puntuadas todas las historias, se comenzó con la realizaciòn de estas, habiendo terminado "Ver gauchadas", "Ver ofrecimientos", "Ver ranking" y "Ver balances",y "Agregar categoría", "Editar categoría" y "Eliminar categoría" fueron empezadas.
+Una vez puntuadas todas las historias, se comenzó con la realizaciòn de éstas, habiendo terminado "Ver gauchadas", "Ver ofrecimientos", "Ver ranking" y "Ver balances",y "Agregar categoría", "Editar categoría" y "Eliminar categoría" fueron empezadas.
  
