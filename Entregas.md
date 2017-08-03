@@ -84,6 +84,20 @@ Por último quedó la historia "Valorar realización de gauchada", esta se puede
 
 Scrum Master: Láttaro Guido.
 
+
 ## 31/07/2017
-Una vez puntuadas todas las historias, se comenzó con la realizaciòn de éstas, habiendo terminado "Ver gauchadas", "Ver ofrecimientos", "Ver ranking" y "Ver balances",y "Agregar categoría", "Editar categoría" y "Eliminar categoría" fueron empezadas.
+Una vez puntuadas todas las historias, se comenzó con la realización de éstas, habiendo terminado "Ver gauchadas", "Ver ofrecimientos", "Ver ranking" y "Ver balances",y "Agregar categoría", "Editar categoría" y "Eliminar categoría" fueron empezadas.
+
+
+## 01/08/2017
+Se comenzó y se finalizaron las historias "Agregar sección", "Editar sección" y "Eliminar Sección", siendo estas funciones exclusivas del administrador. Se creó una vista para dichas secciones, teniendo ahí mismo las opciones a realizar.
+
+
+## 02/08/2017
+Se terminaron por completo las historias "Agregar categoría" y "Eliminar categoría", quedando "Editar categoría" solamente por terminar para la finalización de las funciones a realizar.
+
+
+
+
+
  
