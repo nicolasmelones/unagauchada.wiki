@@ -101,6 +101,10 @@ Se terminaron por completo las historias "Agregar categoría" y "Eliminar catego
 En el día de la fecha se finalizó la historia "Editar categoría", pudiendo el administrador cambiar el nombre y/o el puntaje mínimo de las categorías existentes. Terminando con todas las historias propuestas.
 
 
+## 04/08/2017
+Se llevaron a cabo las pruebas y verificaciones correspondientes para asegurar la funcionalidad y la calidad del sistema
+
+
 
 
 
