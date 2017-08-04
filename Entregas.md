@@ -97,6 +97,10 @@ Se comenzó y se finalizaron las historias "Agregar sección", "Editar sección"
 Se terminaron por completo las historias "Agregar categoría" y "Eliminar categoría", quedando "Editar categoría" solamente por terminar para la finalización de las funciones a realizar.
 
 
+## 03/08/2017
+En el día de la fecha se finalizó la historia "Editar categoría", pudiendo el administrador cambiar el nombre y/o el puntaje mínimo de las categorías existentes. Terminando con todas las historias propuestas.
+
+
 
 
 
